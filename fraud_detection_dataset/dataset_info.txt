@@ -1,0 +1,24 @@
+FRAUD DETECTION DATASET
+================================================================================
+
+Created: 1772907723.1396873
+Random Seed: 42
+Train/Val Split: 80% / 20%
+
+DATASET STATISTICS:
+--------------------------------------------------------------------------------
+Training Set:
+  - Real Artwork: 1600
+  - AI Generated: 1600
+  - Total: 3200
+
+Validation Set:
+  - Real Artwork: 400
+  - AI Generated: 400
+  - Total: 800
+
+Grand Total: 4000
+
+DIRECTORY STRUCTURE:
+--------------------------------------------------------------------------------
+C:\Users\hepsiba preetha\Downloads\projects\artvio\fraud_detection_dataset/
